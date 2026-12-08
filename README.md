@@ -1,7 +1,5 @@
 # CLIP × STL-10 — Classification zero-shot et évaluation de robustesse
 
-Projet universitaire de **Vision-Language Models (VLM)** — 3LIG, parcours Business Intelligence, 2026–2027.
-
 Ce projet étudie la capacité de CLIP à reconnaître des objets à partir de descriptions textuelles, sans réentraînement sur le dataset STL-10.
 
 ## Objectifs
@@ -70,7 +68,7 @@ Python · PyTorch · Hugging Face Transformers · NumPy · Pandas · Pillow · M
 
 ## Exécution
 
-Ouvrir [CLIP_STL10_Final.ipynb](CLIP_STL10_Final.ipynb) dans Google Colab ou Jupyter Notebook, puis exécuter les cellules dans l'ordre.
+Ouvrir notebook dans Google Colab ou Jupyter Notebook, puis exécuter les cellules dans l'ordre.
 
 La première cellule installe les dépendances manquantes. Le dataset et les poids de CLIP sont téléchargés automatiquement au premier lancement : une connexion Internet est nécessaire. Un GPU est facultatif.
 
